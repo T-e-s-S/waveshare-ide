@@ -1,0 +1,5 @@
+.pio/
+.vscode/
+backups/
+.tools/
+build-logs/

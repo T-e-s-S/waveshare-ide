@@ -1,0 +1,3 @@
+# Install into PlatformIO's penv before building, if repairing this toolchain.
+# 6.2.0.post1 identifies as 6.2.0-post.1 and fails this platform's >=6.2.0 gate.
+pioarduino==6.2.0
